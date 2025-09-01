@@ -1,4 +1,4 @@
-- 👨🏾‍💻 I’m a software engineer based in New York City
+- 👨🏾‍💻 I’m an AI engineer based in San Francisco. I previously lived in NYC for several years.
 - 📚 I studied Computer Science at the University of Waterloo
 - 💡 Some of my interests are: machine learning, distributed systems, and psychology
 <!--
