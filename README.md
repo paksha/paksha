@@ -1,5 +1,5 @@
-- 👨🏾‍💻 I’m a Canadian AI engineer based in San Francisco. I previously lived in NYC for several years.
-- 📚 I studied Computer Science at the University of Waterloo
+- 👨🏾‍💻 I’m a Canadian AI engineer based in SF. I previously lived in NYC for several years.
+- 📚 I studied CS at Waterloo.
 - 💡 Some of my interests are: machine learning, distributed systems, and psychology
 <!--
 <div>
